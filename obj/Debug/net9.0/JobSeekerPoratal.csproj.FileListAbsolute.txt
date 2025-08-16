@@ -1,0 +1,14 @@
+C:\Users\liuti\OneDrive\Desktop\COS20007\JobSeekerPoratal\bin\Debug\net9.0\JobSeekerPoratal.exe
+C:\Users\liuti\OneDrive\Desktop\COS20007\JobSeekerPoratal\bin\Debug\net9.0\JobSeekerPoratal.deps.json
+C:\Users\liuti\OneDrive\Desktop\COS20007\JobSeekerPoratal\bin\Debug\net9.0\JobSeekerPoratal.runtimeconfig.json
+C:\Users\liuti\OneDrive\Desktop\COS20007\JobSeekerPoratal\bin\Debug\net9.0\JobSeekerPoratal.dll
+C:\Users\liuti\OneDrive\Desktop\COS20007\JobSeekerPoratal\bin\Debug\net9.0\JobSeekerPoratal.pdb
+C:\Users\liuti\OneDrive\Desktop\COS20007\JobSeekerPoratal\obj\Debug\net9.0\JobSeekerPoratal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\liuti\OneDrive\Desktop\COS20007\JobSeekerPoratal\obj\Debug\net9.0\JobSeekerPoratal.AssemblyInfoInputs.cache
+C:\Users\liuti\OneDrive\Desktop\COS20007\JobSeekerPoratal\obj\Debug\net9.0\JobSeekerPoratal.AssemblyInfo.cs
+C:\Users\liuti\OneDrive\Desktop\COS20007\JobSeekerPoratal\obj\Debug\net9.0\JobSeekerPoratal.csproj.CoreCompileInputs.cache
+C:\Users\liuti\OneDrive\Desktop\COS20007\JobSeekerPoratal\obj\Debug\net9.0\JobSeekerPoratal.dll
+C:\Users\liuti\OneDrive\Desktop\COS20007\JobSeekerPoratal\obj\Debug\net9.0\refint\JobSeekerPoratal.dll
+C:\Users\liuti\OneDrive\Desktop\COS20007\JobSeekerPoratal\obj\Debug\net9.0\JobSeekerPoratal.pdb
+C:\Users\liuti\OneDrive\Desktop\COS20007\JobSeekerPoratal\obj\Debug\net9.0\JobSeekerPoratal.genruntimeconfig.cache
+C:\Users\liuti\OneDrive\Desktop\COS20007\JobSeekerPoratal\obj\Debug\net9.0\ref\JobSeekerPoratal.dll
